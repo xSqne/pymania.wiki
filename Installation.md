@@ -1,4 +1,4 @@
-To run the game, download the latest release ([Here](https://github.com/xSqne/pymania/releases/latest)).
+To run the game, download the latest release ([Here](https://github.com/xSqne/pymania/archive/refs/heads/master.zip)).
 
 Unzip the files and install the required modules by running `pip install -r requirements.txt`
 
